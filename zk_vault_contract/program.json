@@ -1,0 +1,6 @@
+{
+    "program": "zk_vault.aleo",
+    "version": "1.0.0",
+    "description": "Aleo Privacy Vault",
+    "license": "MIT"
+}
